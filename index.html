@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Police Pursuit — Tricolor Edition</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game-wrap">
+  <canvas id="game" aria-label="Jogo de perseguição policial"></canvas>
+  <section id="hud">
+    <div class="pill">🚗 <span id="speed">0</span> km/h</div>
+    <div class="pill">⭐ <span id="wanted">0</span></div>
+    <div class="pill" id="status">BMW M3 E46</div>
+  </section>
+  <div id="message">Use WASD / setas ou os controles na tela</div>
+  <div id="controls">
+    <div class="steering">
+      <button data-key="ArrowLeft" aria-label="Virar à esquerda">◀</button>
+      <button data-key="ArrowRight" aria-label="Virar à direita">▶</button>
+    </div>
+    <div class="pedals">
+      <button data-key="ArrowUp" class="gas">ACELERAR</button>
+      <button data-key="ArrowDown" class="brake">FREAR</button>
+    </div>
+  </div>
+  <button id="restart">↻ Reiniciar</button>
+</main>
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#10151b;color:#fff;font-family:system-ui,Arial}
+#game-wrap{position:relative;width:100%;height:100%;max-width:1100px;margin:auto;background:#26352d}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+#hud{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none}
+.pill{background:#07111ddd;border:1px solid #ffffff30;border-radius:12px;padding:8px 12px;font-weight:800;font-size:14px;text-shadow:0 1px 2px #000}
+#message{position:absolute;top:62px;left:12px;right:12px;text-align:center;font-size:12px;color:#fff;text-shadow:0 2px 4px #000;pointer-events:none}
+#controls{position:absolute;bottom:18px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:end;pointer-events:none}
+.steering,.pedals{display:flex;gap:10px;pointer-events:auto}
+button{border:1px solid #ffffff55;color:white;background:#101820cc;border-radius:15px;font-weight:900;touch-action:none;user-select:none}
+.steering button{width:62px;height:58px;font-size:25px}
+.pedals button{width:76px;height:58px;font-size:11px}
+button.gas{background:#126b43dd}button.brake{background:#963a35dd}
+#restart{position:absolute;right:14px;top:64px;padding:8px 12px;font-size:12px}
+@media(min-width:800px){#controls{opacity:.72}.steering button,.pedals button{width:72px;height:62px}}
